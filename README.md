@@ -23,18 +23,11 @@ Projet d'infrastructure as code combinant Vagrant, K3S, K3D, Docker et Kubernete
 ```
 .
 ├── install_tools.sh       # Script d'installation des dépendances
-├── p1/                    # Part 1 — Cluster K3S avec Vagrant
-├── p2/                    # Part 2 — (en cours)
-├── p3/                    # Part 3 — (à venir)
-└── bonus/                 # Bonus — (à venir)
+├── p1/                    # Part 1 — Cluster K3s avec Vagrant
+├── p2/                    # Part 2 — Cluster K3s et 3 simple app
+├── p3/                    # Part 3 — Cluster K3d avec Argo CD
+└── bonus/                 # Bonus — Gitlab
 ```
-
-## Progression
-
-- [x] **Part 1** — Cluster K3S (server + worker) *(à tester)*
-- [ ] **Part 2** — En cours
-- [ ] **Part 3** — À venir
-- [ ] **Bonus** — À venir
 
 ## Lancement
 
