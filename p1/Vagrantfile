@@ -1,7 +1,7 @@
 #-*- mode: ruby -*-
 # vi: set ft=ruby :
 
-require_relative "conf/variables"
+require_relative "../conf/variables"
 
 Vagrant.configure("2") do |config|
   config.vm.box = OS

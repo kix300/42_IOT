@@ -1,0 +1,11 @@
+resources:
+  - ../../base
+nameSuffix: "1"
+labels:
+  - pairs:
+      app: app1
+    includeSelectors: true
+    includeTemplates: true
+replicas:
+  - name: app1
+    count: 1

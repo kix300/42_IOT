@@ -1,0 +1,5 @@
+resources:
+  - overlays/app1
+  - overlays/app2
+  - overlays/app3
+  - ingress.yaml
